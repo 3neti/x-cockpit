@@ -1,0 +1,23 @@
+{
+    "name": "3neti/x-cockpit",
+    "description": "Theme registration and publishing for the Cockpit shell.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.4",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LBHurtado\\XCockpit\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["LBHurtado\\XCockpit\\CockpitServiceProvider"]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
